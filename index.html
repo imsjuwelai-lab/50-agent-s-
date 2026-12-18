@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMS JUWEL SMART AI AGENT AGENCY JS</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0b1220;color:#fff;font-family:sans-serif;margin:0;padding:16px;text-align:center}
+h1{color:#00e5ff;font-size:21px;margin:5px}
+h2{font-size:16px;margin:5px}
+p{color:#cbd5e1}
+input,select{width:100%;padding:13px;margin:6px 0;border-radius:10px;border:1px solid #334155;background:#16213a;color:#fff;font-size:15px}
+button{background:#00c853;color:#fff;border:0;padding:14px;margin:6px 0;border-radius:12px;font-size:15px;width:100%;font-weight:bold}
+.blue{background:#0288d1}.orange{background:#ef6c00}.purple{background:#7b1fa2}.red{background:#c62828}
+#box{background:#fff;color:#111;padding:15px;border-radius:12px;margin-top:15px;text-align:left;white-space:pre-line;line-height:1.6}
+.card{background:#16213a;padding:14px;border-radius:14px;margin:12px 0;text-align:left}
+.card b{color:#00e5ff}
+</style>
+</head>
+<body>
+
+<h1>Assalamu Alaikum</h1>
+<h2>IMS JUWEL SMART AI AGENT AGENCY JS</h2>
+<p>50 AI Agent, 1 Dashboard<br>Affiliate Income | Shop Service | Digital Product</p>
+
+<div class="card">
+<b>তোমার তথ্য এখানে লিখো</b>
+<input id="shop" placeholder="দোকান / তোমার নাম - যেমন: IMS Juwel">
+<input id="product" placeholder="Product এর নাম - যেমন: মেয়েদের কুর্তি">
+<input id="price" type="number" placeholder="দাম টাকায় - যেমন: 500">
+<input id="offer" placeholder="Offer - যেমন: আজকে অর্ডার করলে ডেলিভারি ফ্রি">
+<input id="link" placeholder="EarnKaro / Affiliate Link এখানে দাও">
+<input id="whatsapp" placeholder="WhatsApp নম্বর">
+<input id="customer" placeholder="Customer এর নাম">
+</div>
+
+<button onclick="boss()">👑 1. Boss Agent - 50 Agent ON করো</button>
+<button class="blue" onclick="poster()">🎨 2. Poster Agent - Poster এর লেখা বানাও</button>
+<button class="purple" onclick="video()">🎬 3. Video Agent - Motion Video Script বানাও</button>
+<button class="orange" onclick="affiliate()">💰 4. Affiliate Agent - Caption + Commission হিসাব</button>
+<button class="blue" onclick="reply()">💬 5. Reply Agent - Customer কে উত্তর দাও</button>
+<button onclick="order()">🛒 6. Order Agent - Order এর মেসেজ বানাও</button>
+<button class="orange" onclick="payment()">💳 7. Payment Agent - UPI Payment মেসেজ</button>
+<button class="purple" onclick="digital()">📱 8. Digital Product Agent - Poster/Video Service বিক্রি</button>
+<button class="red" onclick="hisab()">🧮 9. Hisab Agent - 20টা Order এ কত লাভ?</button>
+<button onclick="copyBox()">📋 উপরের লেখাটা Copy করো</button>
+
+<div id="box">Assalamu Alaikum!
+Boss Agent অপেক্ষা করছে...
+প্রথমে উপরে তথ্য লিখো, তারপর যেকোনো বাটনে ক্লিক করো।</div>
+
+<script>
+let agents=[
+"Boss Agent","Manager Agent","Poster Agent","Video Agent","Script Agent",
+"Caption Agent","Hashtag Agent","Affiliate Agent","EarnKaro Agent","Price Agent",
+"Reply Agent","WhatsApp Agent","Order Agent","Payment Agent","Delivery Agent",
+"Facebook Agent","Instagram Agent","YouTube Agent","Telegram Agent","X Agent",
+"LinkedIn Agent","Customer Agent","Offer Agent","Discount Agent","Stock Agent",
+"Photo Agent","Logo Agent","Banner Agent","Reels Agent","Shorts Agent",
+"Thumbnail Agent","Title Agent","Description Agent","Comment Agent","Review Agent",
+"Hisab Agent","Profit Agent","Expense Agent","Report Agent","Reminder Agent",
+"Shop Agent","Digital Product Agent","Course Agent","Ebook Agent","Template Agent",
+"Lead Agent","Follow-up Agent","Trust Agent","Support Agent","Success Agent"
+];
+
+function v(id){return document.getElementById(id).value.trim()}
+function show(t){document.getElementById('box').innerText=t;window.scrollTo(0,document.body.scrollHeight)}
+function data(){
+return{
+shop:v('shop')||"IMS JUWEL SMART AI AGENT AGENCY JS",
+product:v('product')||"এই Product টা",
+price:Number(v('price'))||500,
+offer:v('offer')||"আজকে অর্ডার করলে বিশেষ অফার",
+link:v('link')||"এখানে তোমার Affiliate Link বসবে",
+whatsapp:v('whatsapp')||"WhatsApp এ মেসেজ করো",
+customer:v('customer')||"ভাই/আপু"
+}}
+
+function boss(){
+let s="Assalamu Alaikum! Ami Boss Agent 👑\nIMS JUWEL SMART AI AGENT AGENCY JS\n\n50 TA AGENT ON HOYE GELO:\n\n";
+agents.forEach((a,i)=>{s+=(i+1)+". "+a+" : ON ✅\n"});
+s+="\nসব Agent কাজের জন্য তৈরি। এখন Poster, Video বা Affiliate বাটনে ক্লিক করো।";
+show(s)
+}
+
+function poster(){
+let d=data();
+show(`🎨 POSTER এর লেখা তৈরি:
+
+Assalamu Alaikum!
+${d.shop}
+
+🔥 ${d.product} 🔥
+মাত্র ₹${d.price} টাকা!
+${d.offer}
+
+✅ ভালো কোয়ালিটি
+✅ সারা ভারতে ডেলিভারি
+✅ Cash on Delivery আছে
+
+অর্ডার করতে WhatsApp করো:
+${d.whatsapp}
+
+👉 ${d.link}`)
+}
+
+function video(){
+let d=data();
+show(`🎬 MOTION GRAPHICS VIDEO SCRIPT (30 সেকেন্ড):
+
+0-3 সেকেন্ড: Assalamu Alaikum! থামো, এটা দেখো!
+3-8 সেকেন্ড: ${d.product} এখন মাত্র ₹${d.price} টাকায়!
+8-15 সেকেন্ড: ${d.offer}
+15-22 সেকেন্ড: কোয়ালিটি দেখো, সবাই পছন্দ করছে।
+22-27 সেকেন্ড: স্ট
